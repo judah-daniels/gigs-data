@@ -1,15 +1,5 @@
 [
   {
-    "id": "2026-11-05-peggys-skylight",
-    "date": "2026-11-05",
-    "start": "20:00",
-    "end": "22:00",
-    "venue": "Peggy's Skylight",
-    "area": "Nottingham",
-    "blurb": "Judah Daniels Trio: an evening of originals, old and new. With Macy Wright on double bass and Luke McCarthy on drums.",
-    "tickets": "https://peggysskylight.co.uk/events/judah-daniels-trio-5th-nov-2026/"
-  },
-  {
     "id": "2026-11-08-osteria-vibrato-soho",
     "date": "2026-11-08",
     "start": "13:30",
@@ -90,5 +80,15 @@
     "area": "Soho",
     "blurb": "Solo piano.",
     "ticketsMode": "free"
+  },
+  {
+    "id": "2026-11-05-peggys-skylight",
+    "date": "2026-11-05",
+    "start": "20:00",
+    "end": "22:00",
+    "venue": "Peggy's Skylight",
+    "area": "Nottingham",
+    "blurb": "Judah Daniels Trio: an evening of originals, old and new. With Macy Wright on double bass and Luke McCarthy on drums.",
+    "tickets": "https://peggysskylight.co.uk/events/judah-daniels-trio-5th-nov-2026/"
   }
 ]
