@@ -1,15 +1,5 @@
 [
   {
-    "id": "2026-11-08-osteria-vibrato-soho",
-    "date": "2026-11-08",
-    "start": "13:30",
-    "end": "15:30",
-    "venue": "Osteria Vibrato",
-    "area": "Soho",
-    "blurb": "Solo Piano set, table bookings recommended.",
-    "ticketsMode": "free"
-  },
-  {
     "id": "2026-11-10-osteria-vibrato-soho",
     "date": "2026-11-10",
     "start": "19:30",
@@ -90,5 +80,15 @@
     "area": "Nottingham",
     "blurb": "Judah Daniels Trio: an evening of originals, old and new. With Macy Wright on double bass and Luke McCarthy on drums.",
     "tickets": "https://peggysskylight.co.uk/events/judah-daniels-trio-5th-nov-2026/"
+  },
+  {
+    "id": "2026-11-08-osteria-vibrato-soho",
+    "date": "2026-11-08",
+    "start": "13:30",
+    "end": "15:30",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "blurb": "Solo Piano set, table bookings recommended.",
+    "ticketsMode": "free"
   }
 ]
