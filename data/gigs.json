@@ -1,15 +1,5 @@
 [
   {
-    "id": "2026-11-11-mu",
-    "date": "2026-11-11",
-    "start": "19:30",
-    "end": "22:00",
-    "venue": "Mu",
-    "area": "Dalston",
-    "blurb": "Solo piano",
-    "ticketsMode": "free"
-  },
-  {
     "id": "2026-11-25-mu-ldn",
     "date": "2026-11-25",
     "start": "19:30",
@@ -89,6 +79,16 @@
     "venue": "Osteria Vibrato",
     "area": "Soho",
     "blurb": "Solo piano. Bookings recommended.",
+    "ticketsMode": "free"
+  },
+  {
+    "id": "2026-11-11-mu",
+    "date": "2026-11-11",
+    "start": "19:30",
+    "end": "22:00",
+    "venue": "Mu",
+    "area": "Dalston",
+    "blurb": "Solo piano",
     "ticketsMode": "free"
   }
 ]
