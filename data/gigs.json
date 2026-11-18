@@ -10,6 +10,42 @@
     "ticketsMode": "free"
   },
   {
+    "id": "2026-12-01-osteria-vibrato-soho",
+    "date": "2026-12-01",
+    "start": "19:30",
+    "end": "21:15",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "ticketsMode": "free"
+  },
+  {
+    "id": "2026-12-03-osteria-vibrato-soho",
+    "date": "2026-12-03",
+    "start": "19:30",
+    "end": "21:15",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "ticketsMode": "free"
+  },
+  {
+    "id": "2026-12-10-osteria-vibrato-soho",
+    "date": "2026-12-10",
+    "start": "19:30",
+    "end": "21:15",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "ticketsMode": "free"
+  },
+  {
+    "id": "2026-12-16-osteria-vibrato-soho",
+    "date": "2026-12-16",
+    "start": "19:30",
+    "end": "21:15",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "ticketsMode": "free"
+  },
+  {
     "id": "2026-10-19-osteria-vibrato",
     "date": "2026-10-19",
     "start": "20:00",
