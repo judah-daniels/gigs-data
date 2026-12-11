@@ -1,20 +1,29 @@
 [
   {
-    "id": "2026-12-10-osteria-vibrato-soho",
-    "date": "2026-12-10",
+    "id": "2026-12-16-osteria-vibrato-soho",
+    "date": "2026-12-16",
     "start": "19:30",
-    "end": "21:15",
+    "end": "21:00",
     "venue": "Osteria Vibrato",
     "area": "Soho",
     "ticketsMode": "free"
   },
   {
-    "id": "2026-12-16-osteria-vibrato-soho",
-    "date": "2026-12-16",
+    "id": "2026-12-31-mu-ldn",
+    "date": "2026-12-31",
+    "start": "19:00",
+    "end": "00:30",
+    "venue": "Mu",
+    "area": "Dalston",
+    "tickets": "https://www.instagram.com/p/DgH0QgOjA3x/"
+  },
+  {
+    "id": "2027-01-13-mu-ldn",
+    "date": "2027-01-13",
     "start": "19:30",
-    "end": "21:15",
-    "venue": "Osteria Vibrato",
-    "area": "Soho",
+    "end": "22:00",
+    "venue": "Mu",
+    "area": "Dalston",
     "ticketsMode": "free"
   },
   {
@@ -130,6 +139,15 @@
   {
     "id": "2026-12-03-osteria-vibrato-soho",
     "date": "2026-12-03",
+    "start": "19:30",
+    "end": "21:15",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "ticketsMode": "free"
+  },
+  {
+    "id": "2026-12-10-osteria-vibrato-soho",
+    "date": "2026-12-10",
     "start": "19:30",
     "end": "21:15",
     "venue": "Osteria Vibrato",
