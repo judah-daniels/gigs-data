@@ -1,15 +1,5 @@
 [
   {
-    "id": "2026-12-16-osteria-vibrato-soho",
-    "date": "2026-12-16",
-    "start": "19:30",
-    "end": "21:00",
-    "venue": "Osteria Vibrato",
-    "area": "Soho",
-    "blurb": "solo piano",
-    "ticketsMode": "free"
-  },
-  {
     "id": "2026-12-31-mu-ldn",
     "date": "2026-12-31",
     "start": "19:00",
@@ -155,6 +145,16 @@
     "end": "21:15",
     "venue": "Osteria Vibrato",
     "area": "Soho",
+    "ticketsMode": "free"
+  },
+  {
+    "id": "2026-12-16-osteria-vibrato-soho",
+    "date": "2026-12-16",
+    "start": "19:30",
+    "end": "21:00",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "blurb": "solo piano",
     "ticketsMode": "free"
   }
 ]
