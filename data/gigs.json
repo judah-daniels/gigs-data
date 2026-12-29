@@ -165,5 +165,14 @@
     "area": "Soho",
     "blurb": "solo piano",
     "ticketsMode": "free"
+  },
+  {
+    "id": "2026-12-30-osteria-vibrato-soho",
+    "date": "2026-12-28",
+    "start": "20:00",
+    "end": "21:00",
+    "venue": "Osteria Vibrato",
+    "area": "Soho",
+    "ticketsMode": "free"
   }
 ]
