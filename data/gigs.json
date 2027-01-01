@@ -1,15 +1,5 @@
 [
   {
-    "id": "2026-12-31-mu-ldn",
-    "date": "2026-12-31",
-    "start": "19:00",
-    "end": "00:30",
-    "venue": "Mu",
-    "area": "Dalston",
-    "blurb": "trio",
-    "tickets": "https://www.instagram.com/p/DgH0QgOjA3x/"
-  },
-  {
     "id": "2027-01-13-mu-ldn",
     "date": "2027-01-13",
     "start": "19:30",
@@ -174,5 +164,15 @@
     "venue": "Osteria Vibrato",
     "area": "Soho",
     "ticketsMode": "free"
+  },
+  {
+    "id": "2026-12-31-mu-ldn",
+    "date": "2026-12-31",
+    "start": "19:00",
+    "end": "00:30",
+    "venue": "Mu",
+    "area": "Dalston",
+    "blurb": "trio",
+    "tickets": "https://www.instagram.com/p/DgH0QgOjA3x/"
   }
 ]
